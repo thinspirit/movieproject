@@ -1,0 +1,481 @@
+[
+  {
+    "position": 1,
+    "title": "The Wizard of Oz",
+    "year": 1939,
+    "imdb_id": "tt0032138",
+    "synopsis": "A Kansas farm girl is swept away by a tornado to a Technicolor wonderland where she follows a yellow brick road to find a wizard who might send her home. The template for every 'there's no place like home' story ever told — and still the best.",
+    "connection": "The story you know. Now see Oz from the witches' side.",
+    "block": "The Other Side of Oz"
+  },
+  {
+    "position": 2,
+    "title": "Wicked",
+    "year": 2024,
+    "imdb_id": "tt1262426",
+    "synopsis": "The untold story of the witches of Oz — how a green-skinned outcast and a perky popular girl became unlikely friends, and how good and wicked are never quite what they seem. Defying gravity, indeed.",
+    "connection": "Another outsider who doesn't fit in — but punk, queer, and raw."
+  },
+  {
+    "position": 3,
+    "title": "Hedwig and the Angry Inch",
+    "year": 2001,
+    "imdb_id": "tt0248845",
+    "synopsis": "A genderqueer East German punk rocker tells her life story through a concert in a chain of failing restaurants. John Cameron Mitchell's indie triumph.",
+    "connection": "Stay in the queer outsider lane. The midnight movie that started it all."
+  },
+  {
+    "position": 4,
+    "title": "The Rocky Horror Picture Show",
+    "year": 1975,
+    "imdb_id": "tt0073629",
+    "synopsis": "A squeaky-clean couple stumbles into a castle full of aliens, fishnets, and sexual liberation. Tim Curry in a corset invented the midnight movie, and every audience participation tradition that followed.",
+    "connection": "Same era, but the mainstream teen mirror image. 50s nostalgia.",
+    "block": "Rebels & Misfits"
+  },
+  {
+    "position": 5,
+    "title": "Grease",
+    "year": 1978,
+    "imdb_id": "tt0077631",
+    "synopsis": "A summer fling between a greaser and a good girl gets complicated when they end up at the same high school. Sandy and Danny's leather-jacket love story defined a generation's idea of 1950s cool.",
+    "connection": "Another outsider dances her way in — but with civil rights teeth."
+  },
+  {
+    "position": 6,
+    "title": "Hairspray",
+    "year": 2007,
+    "imdb_id": "tt0427327",
+    "synopsis": "A plus-size teenager in 1960s Baltimore dances her way onto a local TV show and fights to integrate the program. Big hair, bigger heart, and a John Travolta fat suit that somehow works.",
+    "connection": "Stays in the Motown era. Race, fame, and the cost of the spotlight."
+  },
+  {
+    "position": 7,
+    "title": "Dreamgirls",
+    "year": 2006,
+    "imdb_id": "tt0443489",
+    "synopsis": "Three Detroit singers ride the Motown wave from backup act to superstardom, watching their sound get sanitized and their bonds tested along the way. Beyoncé shines, but Jennifer Hudson detonates.",
+    "connection": "Another music industry story. Prince at his peak.",
+    "block": "The Price of Fame"
+  },
+  {
+    "position": 8,
+    "title": "Purple Rain",
+    "year": 1984,
+    "imdb_id": "tt0087957",
+    "synopsis": "Prince plays a version of himself — a Minneapolis musician battling his demons, his band, and a rival for the spotlight. The music transcends everything else.",
+    "connection": "Music industry tragedy. What fame takes from you."
+  },
+  {
+    "position": 9,
+    "title": "A Star Is Born",
+    "year": 2018,
+    "imdb_id": "tt1517451",
+    "synopsis": "A fading country-rock musician discovers and falls in love with a young singer, boosting her career as his spirals downward. Bradley Cooper and Lady Gaga make the fourth version of this story feel like the first time.",
+    "connection": "Dreams vs. love in showbiz — a direct love letter to classic Hollywood."
+  },
+  {
+    "position": 10,
+    "title": "La La Land",
+    "year": 2016,
+    "imdb_id": "tt3783958",
+    "synopsis": "A jazz pianist and an aspiring actress fall in love in Los Angeles, chasing dreams that might not have room for each other. Damien Chazelle's valentine to old Hollywood that dares to ask: what if you can't have it all?",
+    "connection": "THE classic Hollywood musical that La La Land is referencing."
+  },
+  {
+    "position": 11,
+    "title": "Singin' in the Rain",
+    "year": 1952,
+    "imdb_id": "tt0045152",
+    "synopsis": "Hollywood's transition from silent films to talkies wreaks havoc on a studio — and one star's voice isn't up to the task. Gene Kelly, Donald O'Connor, and Debbie Reynolds in the most joyful movie ever made.",
+    "connection": "Same era, same theme — a showbiz comeback story.",
+    "block": "Golden Age Hollywood"
+  },
+  {
+    "position": 12,
+    "title": "The Band Wagon",
+    "year": 1953,
+    "imdb_id": "tt0045537",
+    "synopsis": "A washed-up movie star tries to reinvent himself on Broadway, clashing with a highbrow director who wants to turn a simple musical into art. Fred Astaire proves he's anything but over in this sparkling backstage gem.",
+    "connection": "Gene Kelly again. Paris. Art. Romance. The 17-minute ballet."
+  },
+  {
+    "position": 13,
+    "title": "An American in Paris",
+    "year": 1951,
+    "imdb_id": "tt0043278",
+    "synopsis": "An ex-GI stays in Paris to paint, falls for a French girl, and dances through the city in a legendary 17-minute ballet finale. Gene Kelly and Gershwin in glorious Technicolor.",
+    "connection": "Another French musical — entirely sung. Directly influenced La La Land."
+  },
+  {
+    "position": 14,
+    "title": "The Umbrellas of Cherbourg",
+    "year": 1964,
+    "imdb_id": "tt0058450",
+    "synopsis": "A young couple in a French port town are separated by the Algerian War — every word is sung, every frame is candy-colored, and the ending is quietly devastating. Jacques Demy's masterpiece.",
+    "connection": "Paris again. Love. Death. Baz Luhrmann turns it to 11."
+  },
+  {
+    "position": 15,
+    "title": "Moulin Rouge!",
+    "year": 2001,
+    "imdb_id": "tt0203009",
+    "synopsis": "A young poet falls for a courtesan at the Moulin Rouge nightclub in 1900 Paris, while Baz Luhrmann throws pop songs, Bollywood, and MTV editing into a blender set to maximum. Operatic, excessive, heartbreaking.",
+    "connection": "Another nightclub musical — but the darkness creeping in is Nazism.",
+    "block": "Love in Dangerous Times"
+  },
+  {
+    "position": 16,
+    "title": "Cabaret",
+    "year": 1972,
+    "imdb_id": "tt0068327",
+    "synopsis": "An American nightclub singer in 1930s Berlin parties through the Weimar Republic's last days while fascism rises outside the Kit Kat Klub. Liza Minnelli and Bob Fosse create something dark, dazzling, and unforgettable.",
+    "connection": "Nazism again, but from the family fleeing it."
+  },
+  {
+    "position": 17,
+    "title": "The Sound of Music",
+    "year": 1965,
+    "imdb_id": "tt0059742",
+    "synopsis": "A free-spirited nun becomes governess to seven children in Austria, teaches them to sing, falls for their stern father, and faces the Anschluss. Julie Andrews on a mountaintop, forever.",
+    "connection": "Another community under threat of persecution. Tradition vs. change."
+  },
+  {
+    "position": 18,
+    "title": "Fiddler on the Roof",
+    "year": 1971,
+    "imdb_id": "tt0067093",
+    "synopsis": "A Jewish milkman in Tsarist Russia tries to hold onto tradition as his daughters choose love over arrangement and pogroms loom. One of the great adaptations.",
+    "connection": "Culture clash, a strong-willed outsider arrives."
+  },
+  {
+    "position": 19,
+    "title": "The King and I",
+    "year": 1956,
+    "imdb_id": "tt0049408",
+    "synopsis": "A British schoolteacher arrives in 1860s Siam to tutor the king's many children, and the clash of cultures becomes a battle of wills — and something more. Yul Brynner and Deborah Kerr in Rodgers and Hammerstein's most complicated romance.",
+    "connection": "Another transformation/education story. Class, identity, language.",
+    "block": "Transformation & Class"
+  },
+  {
+    "position": 20,
+    "title": "My Fair Lady",
+    "year": 1964,
+    "imdb_id": "tt0058385",
+    "synopsis": "A professor bets he can transform a Cockney flower girl into a proper lady by teaching her to speak properly. Audrey Hepburn is luminous, Rex Harrison talk-sings magnificently, and the Pygmalion question lingers: who really changed?",
+    "connection": "Same Pygmalion DNA. Belle Époque Paris."
+  },
+  {
+    "position": 21,
+    "title": "Gigi",
+    "year": 1958,
+    "imdb_id": "tt0051658",
+    "synopsis": "A young Parisian girl is being groomed for a life as a courtesan, but a bored socialite falls genuinely in love with her instead. Lerner and Loewe in Belle Époque Paris — gorgeous and more subversive than it first appears.",
+    "connection": "Victorian England, class, an orphan looking for belonging."
+  },
+  {
+    "position": 22,
+    "title": "Oliver!",
+    "year": 1968,
+    "imdb_id": "tt0063385",
+    "synopsis": "A London orphan escapes a workhouse, falls in with a gang of young pickpockets, and searches for belonging in the fog-choked streets. Dickens as a lavish musical with real grit underneath the songs.",
+    "connection": "Another orphan musical! Depression-era optimism."
+  },
+  {
+    "position": 23,
+    "title": "Annie",
+    "year": 1982,
+    "imdb_id": "tt0083564",
+    "synopsis": "A plucky Depression-era orphan charms a billionaire, foils her scheming orphanage matron, and insists the sun will come out tomorrow. Relentlessly optimistic and completely aware of it.",
+    "connection": "Rags to riches, spectacle, found family. A showman sells wonder.",
+    "block": "Orphans & Impresarios"
+  },
+  {
+    "position": 24,
+    "title": "The Greatest Showman",
+    "year": 2017,
+    "imdb_id": "tt1485796",
+    "synopsis": "P.T. Barnum rises from nothing to create a spectacle that celebrates the outcasts society rejects. Hugh Jackman leads a jukebox-style original musical that values heart over historical accuracy — and the songs are massive.",
+    "connection": "Another magical impresario and the children who visit his factory."
+  },
+  {
+    "position": 25,
+    "title": "Willy Wonka & the Chocolate Factory",
+    "year": 1971,
+    "imdb_id": "tt0067992",
+    "synopsis": "A poor boy wins a golden ticket to tour the world's most magical chocolate factory, where eccentric genius Willy Wonka tests each child's character. Gene Wilder is wonderfully unhinged. The Oompa Loompas judge you.",
+    "connection": "The prequel. See how they compare."
+  },
+  {
+    "position": 26,
+    "title": "Wonka",
+    "year": 2023,
+    "imdb_id": "tt6166392",
+    "synopsis": "The young Willy Wonka arrives in a city of chocolatiers, dreaming of opening his own shop, and discovers that the chocolate cartel will stop at nothing to crush him. Timothée Chalamet sings and charms in an origin story nobody asked for but somehow works.",
+    "connection": "Fairy tales deconstructed. What happens after 'happily ever after.'"
+  },
+  {
+    "position": 27,
+    "title": "Into the Woods",
+    "year": 2014,
+    "imdb_id": "tt2180411",
+    "synopsis": "Cinderella, Jack, Little Red Riding Hood, and Rapunzel get their fairy tale wishes in Act One — then Act Two asks what happens after 'happily ever after.' Sondheim's brilliant deconstruction, with Meryl Streep as the Witch.",
+    "connection": "Another dark fairy tale. Genre-bending stop-motion.",
+    "block": "Into the Dark"
+  },
+  {
+    "position": 28,
+    "title": "The Nightmare Before Christmas",
+    "year": 1993,
+    "imdb_id": "tt0107688",
+    "synopsis": "The Pumpkin King of Halloween Town discovers Christmas and decides to take it over, with beautifully disastrous results. Tim Burton's stop-motion masterpiece — spooky, sweet, and endlessly rewatchable.",
+    "connection": "Dark comedy. Motown meets B-movie horror. A plant that sings."
+  },
+  {
+    "position": 29,
+    "title": "Little Shop of Horrors",
+    "year": 1986,
+    "imdb_id": "tt0091419",
+    "synopsis": "A meek flower shop worker discovers a plant that feeds on human blood and grants him everything he ever wanted. Doo-wop, sci-fi horror, and Rick Moranis at his most lovable — a cult classic that refuses to die.",
+    "connection": "The darkest musical on the list. Murder and meat pies. Sondheim."
+  },
+  {
+    "position": 30,
+    "title": "Sweeney Todd",
+    "year": 2007,
+    "imdb_id": "tt0408236",
+    "synopsis": "A wrongfully imprisoned barber returns to Victorian London seeking revenge, and teams up with a pie shop owner who has a creative solution for disposing of bodies. Tim Burton and Johnny Depp at their darkest, with Sondheim's razor-sharp score.",
+    "connection": "Another obsessive figure lurking in the dark. Gothic romance."
+  },
+  {
+    "position": 31,
+    "title": "The Phantom of the Opera",
+    "year": 2004,
+    "imdb_id": "tt0293508",
+    "synopsis": "A masked musical genius lurks beneath the Paris Opera House, obsessively tutoring a young soprano and terrorizing anyone who gets in his way. Andrew Lloyd Webber's gothic romance, brought to screen with full bombast.",
+    "connection": "Björk. Lars von Trier. The anti-musical. Devastating."
+  },
+  {
+    "position": 32,
+    "title": "Dancer in the Dark",
+    "year": 2000,
+    "imdb_id": "tt0168629",
+    "synopsis": "A Czech immigrant going blind in small-town Washington escapes into musical fantasies while the real world closes in. Björk + Lars von Trier = emotional annihilation.",
+    "connection": "Another genre-defying, divisive musical thriller. Stay uncomfortable."
+  },
+  {
+    "position": 33,
+    "title": "Emilia Pérez",
+    "year": 2024,
+    "imdb_id": "tt20221436",
+    "synopsis": "A Mexican cartel leader enlists a lawyer to help her transition and disappear, setting off a chain of events that spirals into opera, crime thriller, and musical all at once. Jacques Audiard's wildly ambitious genre collision.",
+    "connection": "Sparks + Leos Carax. Completely unhinged.",
+    "block": "Auteur Musicals"
+  },
+  {
+    "position": 34,
+    "title": "Annette",
+    "year": 2021,
+    "imdb_id": "tt6217926",
+    "synopsis": "A provocative comedian and an opera singer have a child with a remarkable gift — Leos Carax directs a Sparks-written rock opera that is completely, gloriously unhinged.",
+    "connection": "The auteur becomes the subject. Fosse's semi-autobiographical death trip."
+  },
+  {
+    "position": 35,
+    "title": "All That Jazz",
+    "year": 1979,
+    "imdb_id": "tt0078754",
+    "synopsis": "A chain-smoking, pill-popping director-choreographer works himself to death while editing his latest film and staging a new Broadway show. Bob Fosse's thinly veiled autobiography — brilliant, narcissistic, and haunted.",
+    "connection": "NYC performing arts, chasing stardom. Same late-70s energy."
+  },
+  {
+    "position": 36,
+    "title": "Fame",
+    "year": 1980,
+    "imdb_id": "tt0080716",
+    "synopsis": "Students at New York's High School of Performing Arts sweat, dream, and break over four years of grueling training. The original, not the remake — raw, diverse, and pulsing with the energy of kids who want it too badly.",
+    "connection": "Fosse's choreographic DNA lives on. Murder, jazz, and media circus."
+  },
+  {
+    "position": 37,
+    "title": "Chicago",
+    "year": 2002,
+    "imdb_id": "tt0299658",
+    "synopsis": "Two murderesses in 1920s Chicago manipulate the press and a slick lawyer to turn their crimes into celebrity. Rob Marshall's film proved movie musicals weren't dead, and Catherine Zeta-Jones and Renée Zellweger proved they could dance.",
+    "connection": "Another showbiz biography. Streisand's debut. A star is made.",
+    "block": "Showbiz Lives"
+  },
+  {
+    "position": 38,
+    "title": "Funny Girl",
+    "year": 1968,
+    "imdb_id": "tt0062994",
+    "synopsis": "Fanny Brice rises from the Lower East Side to become a Ziegfeld star, but her marriage to a charming gambler can't match her career's trajectory. Barbra Streisand's debut — she arrived fully formed and incandescent.",
+    "connection": "Another real woman's rise and fall. Sung-through. Madonna as Eva."
+  },
+  {
+    "position": 39,
+    "title": "Evita",
+    "year": 1996,
+    "imdb_id": "tt0116250",
+    "synopsis": "The rise of Eva Perón from provincial nobody to Argentina's most powerful woman, narrated by a skeptical Che. Madonna, Antonio Banderas, and Andrew Lloyd Webber's most political score. Don't cry for her — she wouldn't for you.",
+    "connection": "Fantasy biography. Elton John's emotional truth told through his songs."
+  },
+  {
+    "position": 40,
+    "title": "Rocketman",
+    "year": 2019,
+    "imdb_id": "tt2066051",
+    "synopsis": "Elton John's life told as a fantasy musical — the lonely kid, the songwriting partnership, the costumes, the addiction, the survival. Taron Egerton disappears into the role and the musical numbers soar beyond biography into emotional truth.",
+    "connection": "Another artist autobiography — Larson before Rent. Garfield gives everything."
+  },
+  {
+    "position": 41,
+    "title": "tick, tick... BOOM!",
+    "year": 2021,
+    "imdb_id": "tt8721424",
+    "synopsis": "Jonathan Larson, the future creator of Rent, panics as he approaches 30 with nothing produced, questioning whether he should give up on theatre. Andrew Garfield gives everything in Lin-Manuel Miranda's directorial debut — knowing how the story ends makes it devastating.",
+    "connection": "The show Larson wrote. NYC, AIDS, bohemia. See it after his story.",
+    "block": "The Artists"
+  },
+  {
+    "position": 42,
+    "title": "Rent",
+    "year": 2005,
+    "imdb_id": "tt0294870",
+    "synopsis": "Struggling artists in NYC's East Village navigate love, loss, and the AIDS crisis — the film of Larson's landmark rock musical, warts and all.",
+    "connection": "Miranda's NYC love letter. Community, identity, the next generation."
+  },
+  {
+    "position": 43,
+    "title": "In the Heights",
+    "year": 2021,
+    "imdb_id": "tt1321510",
+    "synopsis": "A bodega owner in Washington Heights dreams of his late father's homeland while his neighborhood faces gentrification and change. Lin-Manuel Miranda's first musical, bursting with Latin rhythms, community, and summer heat.",
+    "connection": "NYC, gangs, identity. The original that started it all."
+  },
+  {
+    "position": 44,
+    "title": "West Side Story",
+    "year": 1961,
+    "imdb_id": "tt0055614",
+    "synopsis": "Romeo and Juliet on the streets of 1950s New York, with rival gangs, finger-snapping choreography, and a Bernstein score that hits like a freight train. The original that defined what a movie musical could be.",
+    "connection": "Back to back. See what 60 years changes.",
+    "block": "New York Stories"
+  },
+  {
+    "position": 45,
+    "title": "West Side Story",
+    "year": 2021,
+    "imdb_id": "tt3581652",
+    "synopsis": "Spielberg's reimagining honors the original while giving it new depth — Ariana DeBose's Anita is a revelation, the streets feel lived-in, and Rita Moreno's return closes a circle 60 years in the making.",
+    "connection": "Another NYC story. Vietnam, counterculture, the draft."
+  },
+  {
+    "position": 46,
+    "title": "Hair",
+    "year": 1979,
+    "imdb_id": "tt0079261",
+    "synopsis": "A young Oklahoman arrives in 1960s New York and falls in with a tribe of hippies facing the Vietnam draft. Miloš Forman's film captures the counterculture's ecstasy and its cost — the party ends, and the war doesn't care.",
+    "connection": "Rock opera. Revolution. Same countercultural energy."
+  },
+  {
+    "position": 47,
+    "title": "Jesus Christ Superstar",
+    "year": 1973,
+    "imdb_id": "tt0070239",
+    "synopsis": "The last seven days of Christ told as a rock opera, with Judas as the tortured narrator questioning the whole enterprise. Andrew Lloyd Webber and Tim Rice before they were institutions — raw, provocative, and electric.",
+    "connection": "The Who's rock opera. Peak 70s psychedelia.",
+    "block": "Rock Operas"
+  },
+  {
+    "position": 48,
+    "title": "Tommy",
+    "year": 1975,
+    "imdb_id": "tt0073812",
+    "synopsis": "The Who's deaf, dumb, and blind pinball wizard brought to screen by Ken Russell with Tina Turner, Elton John, and pure psychedelic chaos.",
+    "connection": "After all that bombast, strip everything back. Two people, guitars, Dublin."
+  },
+  {
+    "position": 49,
+    "title": "Once",
+    "year": 2007,
+    "imdb_id": "tt0907657",
+    "synopsis": "An Irish busker and a Czech immigrant connect through music over a few days in Dublin. Micro-budget, intimate, and completely disarming. Won the Oscar for Best Song.",
+    "connection": "Simple Americana. The musical that codified the form."
+  },
+  {
+    "position": 50,
+    "title": "Oklahoma!",
+    "year": 1955,
+    "imdb_id": "tt0048445",
+    "synopsis": "Cowboys and farmers clash over land and love in the Indian Territory as it becomes a state. Rodgers and Hammerstein's first collaboration set the template for the modern musical — and 'Oh, What a Beautiful Mornin'' still delivers.",
+    "connection": "Frontier Americana. The barn-raising.",
+    "block": "Americana"
+  },
+  {
+    "position": 51,
+    "title": "Seven Brides for Seven Brothers",
+    "year": 1954,
+    "imdb_id": "tt0047472",
+    "synopsis": "A backwoodsman's six brothers decide they want wives too, and their solution is... kidnapping. Problematic premise aside, the barn-raising dance sequence is one of the greatest pieces of choreography ever filmed.",
+    "connection": "Small-town Americana. A con man charms a community."
+  },
+  {
+    "position": 52,
+    "title": "The Music Man",
+    "year": 1962,
+    "imdb_id": "tt0056262",
+    "synopsis": "A traveling con man arrives in small-town Iowa to sell instruments and fake band lessons, but a sharp librarian and the town itself start to change him for real. Robert Preston is irresistible. You will believe in River City.",
+    "connection": "Americana. Family. Nostalgia for a simpler time."
+  },
+  {
+    "position": 53,
+    "title": "Meet Me in St. Louis",
+    "year": 1944,
+    "imdb_id": "tt0037059",
+    "synopsis": "A year in the life of a St. Louis family as the 1904 World's Fair approaches — first love, seasonal rituals, and the threat of moving away. Judy Garland and Vincente Minnelli crafting pure, aching Americana.",
+    "connection": "Three sailors in NYC. Pure Golden Age energy."
+  },
+  {
+    "position": 54,
+    "title": "On the Town",
+    "year": 1949,
+    "imdb_id": "tt0041716",
+    "synopsis": "Three sailors get 24 hours of shore leave in New York City and chase love, adventure, and a subway poster girl. Gene Kelly, Frank Sinatra, and the city itself — shot on location when that was revolutionary.",
+    "connection": "NYC hustlers and salvation. Brando tries to sing.",
+    "block": "The Grand Finale"
+  },
+  {
+    "position": 55,
+    "title": "Guys and Dolls",
+    "year": 1955,
+    "imdb_id": "tt0048356",
+    "synopsis": "Times Square gamblers, Salvation Army missionaries, and Marlon Brando attempting to sing — a classic screwball musical romance.",
+    "connection": "A magical visitor transforms a family. Warm and wonderful."
+  },
+  {
+    "position": 56,
+    "title": "Mary Poppins",
+    "year": 1964,
+    "imdb_id": "tt0058331",
+    "synopsis": "A magical nanny arrives to sort out a troubled London family, armed with a bottomless carpet bag, a chalk-painting adventure, and a philosophy of finding wonder in the mundane. Julie Andrews is practically perfect in every way.",
+    "connection": "Pure joy. ABBA. Greek island. The victory lap."
+  },
+  {
+    "position": 57,
+    "title": "Mamma Mia!",
+    "year": 2008,
+    "imdb_id": "tt0795421",
+    "synopsis": "A bride-to-be on a Greek island invites three men who might be her father, and ABBA songs paper over every plot hole with pure, uncut joy. Meryl Streep belting 'Dancing Queen' on a hilltop is cinema.",
+    "connection": "The grand emotional finale. Revolution, redemption, the full power of what musicals can do."
+  },
+  {
+    "position": 58,
+    "title": "Les Misérables",
+    "year": 2012,
+    "imdb_id": "tt1707386",
+    "synopsis": "Jean Valjean's decades-long pursuit of redemption in revolutionary France, with every word sung and every emotion maxed out. Tom Hooper's close-up-heavy approach is divisive, but Anne Hathaway's 'I Dreamed a Dream' silences all debate.",
+    "connection": null
+  }
+]

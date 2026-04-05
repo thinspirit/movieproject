@@ -1,0 +1,12 @@
+{
+  "name": "musical-mondays",
+  "version": "2.0.0",
+  "description": "A curated 58-film musical marathon viewing guide inspired by Too Many Tabs",
+  "main": "build.js",
+  "scripts": {
+    "build": "node build.js",
+    "build:cached": "node build.js --cached",
+    "build:fresh": "node build.js --fresh"
+  },
+  "private": true
+}

@@ -1,0 +1,16 @@
+services:
+  web:
+    build: .
+    container_name: movieproject-web
+    restart: always
+    environment:
+      - VIRTUAL_HOST=movieproject.rvg-tech.com
+      - VIRTUAL_PORT=80
+      - LETSENCRYPT_HOST=movieproject.rvg-tech.com
+      - LETSENCRYPT_EMAIL=admin@rvg-tech.com
+    networks:
+      - nginx-proxy
+
+networks:
+  nginx-proxy:
+    external: true
